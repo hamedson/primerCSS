@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/styles/contacto.css">
+    
+    <title>Fokes Esports</title>
+
+</head>
+<body>
+
+    <header>
+        <h1>Fokes Esports</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="juegos.html">Juegos</a></li>
+                <li><a href="trofeos.html">Trofeos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            <ul>
+        </nav>
+    </header>
+
+    <h2>Fokes Esports, el mejor equipo de México.</h2>
+
+    <hr>
+
+    <div class="contenedor-formulario">
+        <form >
+            <label for="nombre">Cual es tu nombre</label>
+            <input type="text" name="nombre" id="nombre" placeholder="nombre" required>
+            <label for="apellido">Cual es tu apellido</label>
+            <input type="text" name="apellido" id="apellido" placeholder="apellido" required>
+            <label for="email">Pon tu correo</label>
+            <input type="email" name="email" id="email" placeholder="correo">
+            <label for="juego">Que juego juegas</label>
+            <select name="juego" id="juego" required>
+                <option value="Selecciona el juego" disabled selected>Selecciona el juego</option>
+                <option value="Valorant">Valorant</option>
+                <option value="Fortnite">Fortnite</option>
+                <option value="Apex">Apex</option>
+                <option value="Minecraft">Minecraft</option>
+            </select>
+            <label for="comentario">Pon tu comentario</label> <br>
+            <textarea name="comentario" id="comentario" placeholder="Pon tu comentario" style="width: 300px; height: 200px;"></textarea> <br>
+
+            <p>Motivo de Contacto:</p>
+            <input type="radio" name="motivo" id="motivoPlayer"> <label for="motivoPlayer"><i>Ser player</i></label> 
+            <input type="radio" name="motivo" id="motivoFan"> <label for="motivoFan"><i>Ser fan</i></label> 
+            <input type="radio" name="motivo" id="motivoRacista"> <label for="motivoRacista"><i>Ser racista</i></label> 
+            <input type="radio" name="motivo" id="motivoReclamo"> <label for="motivoReclamo"><i>Reclamo</i></label> 
+
+            <input type="submit" value="Enviar">
+        </form>
+    </div>
+
+
+
+    <footer class="footer">
+        <p>Derechos Reservados &copy; 2025</p> 
+        <p>FOKES INC.</p>
+    </footer>
+    
+</body>
+</html>
